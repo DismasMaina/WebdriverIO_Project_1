@@ -1,3 +1,9 @@
 {
-  "cSpell.words": ["initialising", "specfile", "sumologic", "wdio"]
+  "cSpell.words": [
+    "initialising",
+    "pageobjects",
+    "specfile",
+    "sumologic",
+    "wdio"
+  ]
 }

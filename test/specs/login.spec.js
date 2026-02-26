@@ -1,4 +1,4 @@
-const LoginPage = require('../pages/login.pages');
+const LoginPage = require('../pageobjects/login.page');
 
 describe('Demo Tests', () => {
   it('Login Test', async () => {
